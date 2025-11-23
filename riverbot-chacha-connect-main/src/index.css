@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* River Conservation Theme - Light Mode */
+    --background: 210 40% 98%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* River Blue Primary */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 55%;
+
+    /* Nature Green Secondary */
+    --secondary: 160 84% 39%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Soft River Muted */
+    --muted: 210 40% 94%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Warm Character Accent */
+    /* --accent: 20 91% 48%;
+    --accent-foreground: 0 0% 100%; */
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 217 91% 60%;
+
+    /* River Theme Custom Colors */
+    --river-blue: 217 91% 60%;
+    --river-green: 160 84% 39%;
+    --chacha-orange: 20 91% 48%;
+    --water-light: 210 40% 96%;
+    --nature-brown: 30 40% 35%;
+
+    /* Gradients */
+    --gradient-river: linear-gradient(135deg, hsl(217 91% 60%), hsl(160 84% 39%));
+    --gradient-sunset: linear-gradient(135deg, hsl(20 91% 48%), hsl(217 91% 60%));
+    --gradient-nature: linear-gradient(180deg, hsl(210 40% 98%), hsl(210 40% 94%));
+
+    /* Shadows */
+    --shadow-gentle: 0 4px 20px -4px hsl(217 91% 60% / 0.15);
+    --shadow-card: 0 8px 30px -8px hsl(217 91% 60% / 0.2);
+    --shadow-floating: 0 12px 40px -10px hsl(217 91% 60% / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* River Conservation Theme - Dark Mode */
+    --background: 215 28% 17%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 25% 20%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 25% 20%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Brighter River Blue for Dark */
+    --primary: 217 91% 65%;
+    --primary-foreground: 215 28% 17%;
+    --primary-hover: 217 91% 70%;
+
+    /* Darker Nature Green */
+    --secondary: 160 60% 35%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Dark River Muted */
+    --muted: 215 25% 25%;
+    --muted-foreground: 215 15% 65%;
+
+    /* Bright Character Accent */
+    /* --accent: 20 85% 55%;
+    --accent-foreground: 215 28% 17%; */
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 25% 25%;
+    --input: 215 25% 25%;
+    --ring: 217 91% 65%;
+
+    /* Dark River Theme Colors */
+    --river-blue: 217 91% 65%;
+    --river-green: 160 60% 35%;
+    --chacha-orange: 20 85% 55%;
+    --water-light: 215 25% 22%;
+    --nature-brown: 30 25% 25%;
+
+    /* Dark Gradients */
+    --gradient-river: linear-gradient(135deg, hsl(217 91% 65%), hsl(160 60% 35%));
+    --gradient-sunset: linear-gradient(135deg, hsl(20 85% 55%), hsl(217 91% 65%));
+    --gradient-nature: linear-gradient(180deg, hsl(215 28% 17%), hsl(215 25% 20%));
+
+    /* Dark Shadows */
+    --shadow-gentle: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 8px 30px -8px hsl(0 0% 0% / 0.4);
+    --shadow-floating: 0 12px 40px -10px hsl(0 0% 0% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

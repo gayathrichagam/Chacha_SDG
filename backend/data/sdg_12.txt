@@ -1,0 +1,101 @@
+SDG 12 – Responsible Consumption and Production
+Goal: Ensure sustainable consumption and production patterns.
+
+Target 12.1: Implement the 10-Year Framework of Programmes on sustainable consumption and production (SCP), with all countries taking action, with developed countries taking the lead, taking into account the development and capabilities of developing countries.
+
+Target 12.2: By 2030, achieve the sustainable management and efficient use of natural resources.
+
+Target 12.3: By 2030, halve per capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains, including post-harvest losses.
+
+Target 12.4: By 2020, achieve the environmentally sound management of chemicals and all wastes throughout their life cycle, in accordance with agreed international frameworks, and significantly reduce their release to air, water, and soil in order to minimize their adverse impacts on human health and the environment.
+
+Target 12.5: By 2030, substantially reduce waste generation through prevention, reduction, recycling, and reuse.
+
+Target 12.6: Encourage companies, especially large and transnational companies, to adopt sustainable practices and to integrate sustainability information into their reporting cycle.
+
+Target 12.7: Promote public procurement practices that are sustainable, in accordance with national policies and priorities.
+
+Target 12.8: By 2030, ensure that people everywhere have the relevant information and awareness for sustainable development and lifestyles in harmony with nature.
+
+Target 12.a: Support developing countries to strengthen their scientific and technological capacity to move towards more sustainable patterns of consumption and production.
+
+Target 12.b: Develop and implement tools to monitor sustainable development impacts for sustainable tourism that creates jobs and promotes local culture and products.
+
+Target 12.c: Rationalize inefficient fossil-fuel subsidies that encourage wasteful consumption by removing market distortions, in accordance with national circumstances.
+
+ Context and Progress:
+
+1.The world’s consumption and production patterns are currently unsustainable, placing immense pressure on the planet’s ecosystems. Natural resource extraction and use have tripled over the past 50 years, and if left unchecked, global resource use is projected to double by 2060. SDG 12 seeks to fundamentally alter how societies consume resources and manage waste, focusing on efficiency, sustainability, and equity.
+
+
+2.Food waste is one of the most glaring issues in global consumption. Nearly one-third of all food produced globally is lost or wasted each year. This equates to roughly 1.3 billion tons of food, even as millions go hungry. Reducing food loss and waste is vital not only for food security but also for mitigating climate change, as rotting food emits methane, a potent greenhouse gas.
+
+3.The management of hazardous chemicals remains a major challenge, especially in low-income countries where regulatory frameworks are weak. Every year, millions are exposed to harmful substances through improper disposal of chemicals and e-waste. Target 12.4 emphasizes life-cycle management and international agreements such as the Basel and Stockholm Conventions to protect people and ecosystems.
+
+
+4.Waste generation has surged globally, driven by urbanization and growing consumerism. The world generates over 2 billion tons of municipal solid waste annually, with only about 13.5% being recycled and 5.5% composted. Most waste ends up in landfills or is burned, creating environmental and public health hazards. Effective waste management policies are urgently needed.
+
+
+5.Sustainable procurement is a key lever for transformation. Governments and institutions control a significant portion of the economy through public procurement, and adopting sustainability criteria in purchasing decisions can drive demand for environmentally friendly products. Target 12.7 pushes nations to align procurement with sustainable development priorities.
+
+
+6.Many companies are increasingly embracing sustainability, but corporate responsibility remains uneven. Only a fraction of global companies consistently report their environmental impacts. Target 12.6 urges businesses to integrate sustainability into their operational and financial reporting, promoting transparency and long-term accountability.
+
+
+7.Education and awareness play a central role in promoting responsible lifestyles. People make daily choices that collectively impact the planet, from diet to energy use to transportation. Target 12.8 stresses the importance of equipping individuals with the knowledge to make environmentally conscious decisions in harmony with nature.
+
+
+8.Tourism is one of the largest industries globally and has enormous potential to support sustainable development. However, it can also lead to resource overuse, pollution, and cultural disruption. Target 12.b calls for tools to monitor and manage the environmental and social impacts of tourism while promoting local culture and livelihoods.
+
+
+9.The transition to sustainable consumption requires strong scientific and technological capabilities, particularly in developing countries. Target 12.a supports the strengthening of institutional and technical infrastructure, enabling cleaner production processes, resource efficiency, and innovation.
+
+10.Fossil-fuel subsidies are a major barrier to sustainability, distorting energy markets and encouraging overconsumption. Globally, governments spend over $450 billion annually on such subsidies. Target 12.c advocates for rationalizing these subsidies while ensuring protections for the poor and vulnerable.
+
+11.The COVID-19 pandemic revealed deep vulnerabilities in global supply chains and highlighted the need for resilient, circular economies. Many countries are now integrating sustainability into recovery strategies to build back better. Circular approaches focus on extending product life cycles, reducing waste, and maximizing resource value.
+
+12.Consumers wield tremendous power in shifting demand toward sustainable products. The rise of eco-labeling, ethical fashion, and plant-based diets reflects growing awareness. However, accessibility and affordability remain challenges. Equitable solutions are needed to ensure that sustainable choices are not a luxury for the privileged few.
+
+
+13.Urban centers account for the majority of resource use and waste generation. Promoting zero-waste cities and sustainable urban planning can significantly reduce environmental footprints. Local governments play a crucial role in implementing sustainable consumption at the community level.
+
+14.Water use efficiency is another important component of responsible production. Industries and agriculture often consume excessive amounts of water, leading to scarcity and pollution. Integrated water resource management and water-saving technologies can reduce overexploitation and ensure fair access.
+
+
+15.Packaging waste, especially plastics, continues to escalate despite awareness campaigns. Only 9% of plastic ever produced has been recycled. Single-use plastics are now banned or restricted in over 100 countries, but implementation and enforcement vary. A global treaty on plastic pollution is under discussion.
+
+
+16.Textile production is highly resource-intensive, contributing to water pollution and CO₂ emissions. Fast fashion, in particular, has come under scrutiny for unsustainable practices. Promoting circular fashion — including reuse, repair, and recycling — is essential to transforming the industry.
+
+
+17.Agriculture, forestry, and fisheries must adopt sustainable practices to ensure long-term productivity. Overuse of fertilizers and pesticides, deforestation, and overfishing are undermining food security. SDG 12 links closely with SDGs on hunger, climate, and biodiversity.
+
+18.Innovations like the Internet of Things (IoT), AI, and blockchain are being applied to track resource use and reduce waste. These technologies offer exciting possibilities for smart, sustainable systems, but equitable access and digital inclusion are necessary for broad impact.
+
+
+19.Monitoring progress on SDG 12 is complex due to the breadth of the goal and lack of consistent global data. The UN tracks indicators like material footprint, food waste index, and corporate sustainability reporting rates, but many countries lack the capacity for regular updates.
+
+20.A just transition to sustainable consumption must consider workers and communities currently dependent on resource-intensive industries. Policies should include job retraining, financial support, and community engagement to ensure that no one is left behind in the green transition.
+
+
+21.Global cooperation is essential. No country can achieve SDG 12 alone, as supply chains, environmental impacts, and market dynamics are interconnected. International standards, knowledge-sharing, and financial support will be crucial to ensuring sustainable consumption and production worldwide.
+
+Sustainable Supply Chains – Encourage businesses to trace and reduce environmental and social impacts throughout the entire lifecycle of their products, from raw material sourcing to end-of-life disposal.
+
+Circular Economy Innovations – Promote product design that extends lifespan, supports repairability, and enables reuse, remanufacturing, and recycling rather than single-use disposal.
+
+Sustainable Procurement Policies – Governments and institutions can set minimum sustainability criteria in purchasing, stimulating markets for eco-friendly goods and services.
+
+Food Loss and Waste Reduction – Target a 50% reduction in per capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains.
+
+Resource Efficiency in Manufacturing – Implement cleaner production technologies and processes to reduce material intensity, water usage, and chemical pollution in industries.
+
+Consumer Awareness Campaigns – Educate the public about the environmental and social impacts of consumption choices, empowering informed decision-making.
+
+Eco-Labelling and Product Transparency – Introduce standardized labels indicating environmental footprint, enabling consumers to choose lower-impact products.
+
+Extended Producer Responsibility (EPR) – Make manufacturers accountable for the collection, recycling, or safe disposal of their products after use.
+
+Sustainable Tourism Practices – Promote tourism models that reduce waste, conserve biodiversity, and benefit local communities without overexploiting resources.
+
+Global Resource Footprint Monitoring – Track and report national material consumption per capita and per GDP unit to identify unsustainable patterns and set reduction targets.

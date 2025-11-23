@@ -1,0 +1,95 @@
+SDG 7 – Affordable and Clean Energy
+Goal: Ensure access to affordable, reliable, sustainable, and modern energy for all.
+
+Target 7.1: By 2030, ensure universal access to affordable, reliable and modern energy services.
+
+Target 7.2: By 2030, increase substantially the share of renewable energy in the global energy mix.
+
+Target 7.3: By 2030, double the global rate of improvement in energy efficiency.
+
+Target 7.a: By 2030, enhance international cooperation to facilitate access to clean energy research and technology, including renewable energy, energy efficiency and advanced and cleaner fossil-fuel technology, and promote investment in energy infrastructure and clean energy technology.
+
+Target 7.b: By 2030, expand infrastructure and upgrade technology for supplying modern and sustainable energy services for all in developing countries, in particular least developed countries, small island developing States and landlocked developing countries, in accordance with their respective programmes of support.
+
+ Context and Progress:
+
+
+1.Energy access is a basic human need, fundamental to health care, education, business, and livelihoods. Without electricity, children can’t study at night, clinics can’t refrigerate vaccines, and small businesses struggle to operate.
+
+2.Global access to electricity has improved significantly, rising from 83% in 2010 to 91% in 2022. However, 675 million people still live without electricity, most of them in sub-Saharan Africa, where progress has slowed.
+The disparity is stark: While urban access approaches 100% in many regions, rural and remote communities lag behind. Lack of infrastructure and investment make electrification in rural areas a major challenge.
+
+4.Clean cooking remains a crisis: Over 2.3 billion people still rely on wood, charcoal, animal dung, or kerosene for cooking. This contributes to deforestation, indoor air pollution, and 3.2 million premature deaths annually.
+
+5.Women and girls bear the brunt of energy poverty. They spend hours collecting firewood, are exposed to harmful fumes from traditional stoves, and face limitations in education and income-generation due to lack of electricity.
+
+6.Renewable energy is growing rapidly. As of 2023, renewables account for 29% of global electricity production. Solar and wind are leading the charge due to falling costs and technological advancements.
+
+7.Solar energy has seen exponential growth. In 2010, solar PV was still niche and expensive. Now it’s the cheapest source of electricity in many countries and a major driver of rural electrification.
+
+8.Wind energy complements solar by providing utility-scale solutions. Countries like Denmark and Germany generate over 40% of their electricity from wind, while others are scaling up offshore wind potential.
+
+9.Hydropower remains the largest source of renewable electricity, accounting for over half of all renewable generation. However, concerns about ecological impacts and displacement make future expansion complex.
+
+10.Energy efficiency improvements are lagging. The global rate of energy intensity reduction (energy use per unit of GDP) was 1.9% per year during the 2010s, well below the 3.2% needed to meet SDG 7.3.
+
+11.Buildings consume 30–40% of global energy, but efficient technologies like LED lighting, smart thermostats, and passive solar design can significantly reduce consumption and costs.
+
+12.The transport sector remains fossil-fuel dependent, but electric vehicle (EV) adoption is rising. As of 2024, there are over 40 million EVs on the road worldwide.
+
+13.Off-grid and mini-grid solutions are key to closing the energy gap, especially in rural areas where centralized grids are too costly or infeasible. Solar home systems and microgrids are transforming access.
+
+14.International financing for clean energy in developing countries is declining, dropping from USD 26 billion in 2017 to under USD 10 billion in 2022. This threatens progress in least developed countries.
+
+15.Climate change adds urgency. Fossil fuels are responsible for over 70% of global greenhouse gas emissions. Transitioning to clean energy is essential to limit global warming to 1.5°C.
+
+16.Grid stability and storage are becoming more important as renewables scale. Battery storage, hydrogen, and flexible grid technologies are advancing to balance variable energy supply.
+
+17.Access to reliable energy enhances productivity and economic growth. In low-income countries, small manufacturers and agribusinesses need stable power for refrigeration, machinery, and processing.
+
+18.Digital technologies are unlocking smarter energy systems. From AI-powered grids to pay-as-you-go solar platforms, innovation is helping monitor use, reduce loss, and make energy more accessible.
+
+19.Energy justice must be central to the transition. Vulnerable communities risk being left behind without targeted policies to ensure affordability, access, and capacity-building.
+
+20.Youth and communities are key drivers of change. Grassroots clean energy initiatives and local entrepreneurship are helping deploy solutions faster than top-down models alone.
+
+21.Public-private partnerships are vital. Governments set enabling policies, while the private sector brings in capital and innovation. Blended finance models can accelerate deployment in risky markets.
+
+22.Policy coherence matters. SDG 7 is interlinked with goals on health (SDG 3), education (SDG 4), climate (SDG 13), gender equality (SDG 5), and economic growth (SDG 8).
+
+23.To meet SDG 7 by 2030, the world must invest an estimated USD 550 billion annually in energy access, efficiency, and renewable energy—about three times current levels.
+
+24.The 2024 UN High-Level Political Forum on Sustainable Development concluded that achieving universal energy access requires faster innovation, regional cooperation, and a just energy transition for all.
+
+Energy in Healthcare & Emergencies: Reliable power helps preserve vaccines, run diagnostics, and maintain hospital services during disasters—a critical factor for resilient healthcare systems.
+
+Cooking Alternatives & Health Savings: Promoting improved cookstoves, biogas systems, and electric cooking not only cuts emissions but also reduces household air pollution—saving millions of lives and improving productivity.
+
+Decentralized Renewable Microgrids: Community-run solar or wind mini-grids in off-grid areas boost energy independence, job creation, and local resilience.
+
+Lifecycle Emissions of Renewables: While renewables reduce operational emissions, it's essential to account for manufacturing, land use, and end-of-life disposal to plan truly sustainable systems.
+
+Energy Storage Innovations: Beyond batteries, solutions like pumped hydro, compressed air, and green hydrogen contribute to grid stability as renewable capacity grows.
+
+Just Energy Tariffs & Subsidy Phasing: Gradually adjusting fossil-fuel subsidies while protecting the poorest through targeted assistance can accelerate the move to clean, equitable energy.
+
+Integration of Climate & Energy Policies: Aligning energy planning with climate goals ensures policies deliver co-benefits—like improved air quality and emissions reductions.
+
+Energy for Water Security: Solar-powered pumps and desalination are transforming water access in arid regions, linking SDG 7 to clean water (SDG 6).
+
+Local Ownership & Co-ops: Community-owned energy projects—like solar cooperatives—foster local buy-in and equitable distribution of benefits.
+
+Embedded Carbon in Energy Equipment: Encouraging low-embodied-carbon materials (e.g., recycled aluminum) for solar panels and turbines helps reduce overall lifecycle emissions.
+
+Innovative financing models are crucial for accelerating clean energy adoption. Green bonds, climate funds, and impact investing provide new avenues for raising capital. Blended finance, which mixes public and private funds, reduces risks for investors in emerging markets. However, transparent governance and accountability remain essential to ensure funds reach communities in need and create lasting impact.
+
+Education and capacity-building are fundamental for sustaining energy transitions. Training technicians, engineers, and policymakers on renewable technologies equips countries to maintain and expand clean energy infrastructure. Moreover, community awareness programs promote energy-saving behaviors and encourage local entrepreneurship in clean energy solutions, driving demand and fostering ownership.
+
+The integration of digital tools with energy systems enables smarter, more efficient grids. Internet of Things (IoT) sensors and advanced analytics help monitor energy consumption in real-time, detect faults, and optimize distribution. Such “smart grids” not only reduce energy losses but also allow consumers to manage their usage, cutting costs and supporting grid stability.
+
+Energy access and gender equality are deeply connected. Women’s involvement in the energy sector—from leadership roles to grassroots innovation—enhances decision-making and ensures solutions meet diverse needs. Programs focused on empowering women with skills and financing for clean energy businesses can break cycles of poverty and improve health and education outcomes for entire communities.
+
+Sustainable energy infrastructure requires resilience against climate impacts. Extreme weather events like floods, storms, and heatwaves threaten power plants and distribution networks. Designing energy systems with climate adaptation in mind—such as underground cables, flood-resistant solar farms, and decentralized microgrids—helps ensure continuous service even in crisis situations.
+
+Cross-sector collaboration is vital to maximize the benefits of clean energy. For example, linking energy initiatives with agriculture can power irrigation systems, cold storage, and processing facilities, boosting food security and rural incomes. Similarly, integrating energy planning with urban development supports sustainable cities, reducing pollution and improving living standards.
+
